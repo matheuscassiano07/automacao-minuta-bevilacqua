@@ -1,0 +1,4 @@
+temp_contrato.*
+__pycache__/
+.venv/
+.env

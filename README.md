@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/matheuscassiano07/automacao-minuta-bevilacqua/actions/workflows/verificar.yml"><img src="https://github.com/matheuscassiano07/automacao-minuta-bevilacqua/actions/workflows/verificar.yml/badge.svg" alt="Verificar" /></a>
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=000000" alt="Python" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white&labelColor=000000" alt="Flask" />
   <img src="https://img.shields.io/badge/LaTeX-000000?style=for-the-badge&logo=latex&logoColor=white&labelColor=000000" alt="LaTeX" />
